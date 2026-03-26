@@ -1,0 +1,49 @@
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadDashboard()">
+
+<div class="menu">
+  <button onclick="profile()">Profile</button>
+  <button onclick="dashboard()">Calories</button>
+  <button onclick="exercise()">Exercise</button>
+</div>
+
+<h1>Fitness Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Name</h3>
+<p id="name"></p>
+</div>
+
+<div class="card">
+<h3>BMI</h3>
+<p id="bmi"></p>
+</div>
+
+<div class="card">
+<h3>Calories</h3>
+<p id="calories"></p>
+</div>
+
+<div class="card">
+<h3>Weight Gain</h3>
+<p id="gain"></p>
+</div>
+
+<div class="card">
+<h3>Weight Loss</h3>
+<p id="loss"></p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
